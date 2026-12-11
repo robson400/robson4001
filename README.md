@@ -1,36 +1,45 @@
 <div align="center">
 
-<!-- BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057FF,100:00D4FF&height=190&section=header&text=ROBSON%20WILLIAM&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FULLSTACK%20DEVELOPER%20%7C%20EXPERIENCE%20DESIGNER&descSize=14&descAlignY=60&animation=fadeIn" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057FF,100:00D4FF&height=200&section=header&text=ROBSON%20WILLIAM&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=FULLSTACK%20DEVELOPER%20%7C%20EXPERIENCE%20DESIGNER&descSize=15&descAlignY=60&animation=fadeIn" />
-
-<!-- TYPING ANIMATION -->
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Robson+William!+%F0%9F%91%8B;Fullstack+Developer+%7C+6%2B+anos;Experience+Designer+%7C+20%2B+anos;Transformando+ideias+em+experi%C3%AAncias+digitais!" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+Robson+William!;Fullstack+Developer+%7C+6%2B+anos;Experience+Designer+%7C+20%2B+anos;Criatividade+e+tecnologia+em+um+s%C3%B3+lugar!" alt="Animação de apresentação" />
 
 <br/>
 
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)
+<a href="https://github.com/SEU-USUARIO">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:SEU-EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 </div>
 
 👨‍💻 Sobre mim
+
+Sou Robson William, desenvolvedor Fullstack com mais de 6 anos de experiência e Designer de Experiências com mais de 20 anos de atuação.
+
+Minha trajetória une tecnologia, design, criatividade e visão estratégica de produto.
+
+Atuo de ponta a ponta no desenvolvimento de produtos digitais, participando desde a concepção e planejamento até o desenvolvimento, implementação e evolução das soluções.
+
+Acredito que um produto digital de qualidade precisa ir além de funcionar: ele precisa proporcionar experiências intuitivas, eficientes e memoráveis.
+
 javascript
 const robsonWilliam = {
-    nome: "Robson William",
-    profissao: [
+    name: "Robson William",
+    roles: [
         "Fullstack Developer",
         "Experience Designer"
     ],
-
-    experiencia: {
-        desenvolvimento: "6+ anos",
-        design: "20+ anos"
+    experience: {
+        development: "6+ years",
+        design: "20+ years"
     },
-
-    stack: [
+    technologies: [
         "HTML",
         "CSS",
         "Bootstrap",
@@ -39,58 +48,44 @@ const robsonWilliam = {
         "Node.js",
         "SQL"
     ],
-
-    ferramentas: ["Git", "GitHub"],
-
-    atuacao: "Desenvolvimento de produtos digitais end-to-end",
-
-    mindset: "Design + Tecnologia + Experiência",
-
-    objetivo: "Transformar ideias em soluções digitais incríveis."
+    tools: ["Git", "GitHub"],
+    focus: "End-to-end digital products",
+    mindset: "Design + Technology + Innovation"
 };
 
-console.log("Construindo o futuro, uma linha de código por vez! 🚀");
+console.log("Transformando ideias em experiências digitais!");
 
-
-Sou um profissional apaixonado por tecnologia, criatividade e inovação, com mais de 6 anos de experiência em desenvolvimento Fullstack e mais de 20 anos de experiência em Design de Experiências.
-
-Atuo em diferentes frentes de produtos digitais, participando de todo o processo: da concepção da ideia à implementação, integração e evolução da solução.
-
-Acredito que tecnologia e design não devem caminhar separadamente. Meu propósito é conectar essas duas áreas para desenvolver produtos funcionais, intuitivos, escaláveis e que realmente façam a diferença na vida das pessoas.
-
-Meu diferencial? Enxergar o produto por inteiro, equilibrando experiência, estética, estratégia e engenharia.
-
-⚡ Minha Stack Tecnológica
+⚡ Tecnologias e ferramentas
 
 <div align="center">
 
 Front-end
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" alt="HTML, CSS, Bootstrap, JavaScript e React"/>
 
-Back-end & Banco de Dados
+Back-end e banco de dados
 
-<img src="https://skillicons.dev/icons?i=nodejs,mysql" />
+<img src="https://skillicons.dev/icons?i=nodejs,mysql" alt="Node.js e MySQL"/>
 
-Versionamento & Ferramentas
+Ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e VS Code"/>
 
 </div>
 
-🎯 Minhas principais frentes de atuação
+🎯 Áreas de atuação
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 🎨 Experience Design
-Design de experiências digitais
 UX/UI Design
+Design de experiências digitais
 Arquitetura de interfaces
-Design centrado no usuário
-Identidade e comunicação visual
 Usabilidade e interação
+Design centrado no usuário
+Comunicação visual
 
 </td>
 <td width="50%" valign="top">
@@ -99,8 +94,8 @@ Usabilidade e interação
 Desenvolvimento Front-end
 Desenvolvimento Back-end
 Aplicações com React
-APIs e integrações com Node.js
-Modelagem e consultas SQL
+APIs com Node.js
+Banco de dados SQL
 Versionamento com Git/GitHub
 
 </td>
@@ -111,25 +106,29 @@ Versionamento com Git/GitHub
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" alt="Estatísticas do GitHub"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" alt="Linguagens mais utilizadas"/>
 
 </div>
 
-🐍 Contributions Snake
+🔥 Atividade no GitHub
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img width="80%" src="https://streak-stats.demolab.com?user=SEU-USUARIO&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="Sequência de contribuições no GitHub"/>
 
 </div>
 
-🚀 Minha filosofia
+🐍 Minha jornada de contribuições
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg" alt="Animação Snake das contribuições do GitHub"/>
+
+</div>
+
+💡 Minha filosofia
 
 <div align="center">
 
@@ -137,28 +136,32 @@ Versionamento com Git/GitHub
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Citação inspiradora"/>
 
 </div>
 
 🤝 Vamos construir algo incrível?
 
-Estou sempre aberto a novas conexões, desafios criativos, projetos inovadores e oportunidades para transformar boas ideias em grandes produtos digitais.
+Estou aberto a conexões, projetos inovadores, desafios criativos e oportunidades para desenvolver produtos digitais que façam a diferença.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/SEU-LINKEDIN">
-<img src="https://img.shields.io/badge/Conecte--se%20comigo-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"/>
 </a>
 
 <a href="mailto:SEU-EMAIL">
-<img src="https://img.shields.io/badge/Entre%20em%20contato-E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Vamos%20conversar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Meu email"/>
 </a>
 
 <br/><br/>
 
-Obrigado pela visita! 👋
+<img src="https://komarev.com/ghpvc/?username=SEU-USUARIO&label=VISUALIZA%C3%87%C3%95ES%20DO%20PERFIL&color=00D4FF&style=flat" alt="Visualizações do perfil"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057FF,100:00D4FF&height=120&section=footer"/>
+<br/><br/>
+
+Obrigado pela visita! 🚀
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0057FF,100:00D4FF&height=110&section=footer" alt="Rodapé decorativo"/>
 
 </div>
